@@ -25,6 +25,9 @@ Python A2A is a powerful, easy-to-use library for implementing Google's [Agent-t
 
 
 
+[**CodeTrendy Listing Search Agent**](https://codetrendy.com/.well-known/agent-card.json)
+Hosted read-only A2A agent that searches a directory of startups, SaaS, AI and developer tools from a plain-text query. JSON-RPC endpoint: `https://codetrendy.com/api/a2a`, no account or API key. Paid listings rank first in results.
+
 ## Trust & Payment Infrastructure for A2A
 
 Services that provide trust scoring, identity verification, and payment rails for agent-to-agent interactions.
